@@ -1,0 +1,131 @@
+
+
+
+
+
+.mobile-link{
+    text-decoration: none;
+
+}
+
+
+/* .s26u{ */
+/* background-color: tomato;  */
+    /* width:  350px;
+    height: 435px;
+    display: flex;
+    flex-direction: column; */
+/* align-items: center;
+border: solid 3px rgb(87, 87, 87);
+border-radius: 20px;
+margin-left: 5%; */
+    /* justify-content: center; */
+    
+/* } */
+
+
+.buy{
+    border-radius: 10px;
+    border: none;
+    width: 100px;
+    height: 30px;
+    background-color:gray ;
+    color: white;
+    /* margin-bottom: 10px; */
+
+}
+
+
+.select{
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: gray;
+    color: white;
+    /* margin-top: 10px; */
+    /* margin-bottom: 10px; */
+}
+
+
+
+/* .mobile-images{
+    width: 350px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.device-card{
+ width:  350px;
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+align-items: center;
+justify-content: space-between;
+border: solid 3px rgb(58, 70, 175);
+border-radius: 20px;
+
+margin-bottom: 50px;
+}
+
+
+.mobile-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+} */
+
+
+ .mobile-images {
+    width: 100%;
+    height: 300px;
+    object-fit: contain; 
+    margin-top: 10px;
+} 
+
+.mobbox{
+    margin-top: 15vh;
+}
+
+
+.device-card {
+    width: 350px;
+    min-height: 550px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; 
+    
+    border: solid 3px rgb(58, 70, 175);
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 50px;
+    box-sizing: border-box; 
+
+
+}
+
+.mobile-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    
+    gap: 70px; 
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+
+
+.device-card:hover {
+    transform: scale(1.05); 
+    transition: transform 0.5s ease;
+    cursor: pointer;
+    box-shadow: 20px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.mobileh1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,173 @@
+.h1{
+margin: 1;
+padding: 0;
+    color: #ffffff;
+    
+    margin-left: 5px;
+}
+
+.home{
+    height: 100vh;
+    width: 100%;
+
+
+}
+
+.img-s26{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+.mobbox{
+    margin-top: 15vh;
+}
+
+.header{
+    /* margin-bottom: 15vh; */
+    border: #2f2f2f solid 1px;
+    border-radius: 10px;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    /* align-items: center; */
+    width: 100%;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    height: 12vh;
+    background: linear-gradient(45deg, #1f3382,  #484848, #2854a0);
+    padding-right:  50px;
+}
+
+.search{
+  
+height: 30px;
+width: 150px;
+border-radius: 15px;
+
+  
+  /* Эффект стекла */
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  
+  /* Границы и скругление */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  
+  /* Текст */
+  color: white;
+  font-size: 16px;
+  outline: none; /* Убираем стандартную обводку */
+  transition: all 0.3s ease;
+}
+
+/* Эффект при клике (фокусе) */
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+/* Цвет текста-подсказки */
+.glass-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+
+}
+
+
+.mobilebut{
+    text-decoration: none;
+    color: white;
+font-size: 20px;
+
+}
+
+.audiobut{
+    text-decoration: none;
+    color: white;
+font-size: 20px;
+
+}
+
+    .tvbut{
+        text-decoration: none;
+        color: white;
+    font-size: 20px;
+  
+    }
+
+
+    .applbut{
+    text-decoration: none;
+    color: white;
+font-size: 20px;
+
+}
+
+
+.compbut{
+    text-decoration: none;
+    color: white;
+font-size: 20px;
+
+}
+
+
+
+.wearbut{
+    text-decoration: none;
+    color: white;
+font-size: 20px;
+
+}
+
+
+
+.accessbut{
+
+    text-decoration: none;
+    color: white;
+font-size: 20px;
+
+}
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
